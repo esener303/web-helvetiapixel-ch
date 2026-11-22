@@ -263,7 +263,7 @@ a.work-card:hover h3 { color: var(--navy-2); }
 .mini-checks li { display: flex; align-items: center; gap: 7px; color: var(--ink); }
 .mini-checks svg { width: 14px; height: 14px; flex: none; fill: none; stroke: #1a9c5b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
 
-/* ---------- Positioning update: three service paths ---------- */
+/* ---------- Positioning update: service paths ---------- */
 .paths { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; align-items: stretch; }
 .path { position: relative; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 32px 28px; box-shadow: var(--shadow); display: flex; flex-direction: column; scroll-margin-top: 100px; }
 .path h3 { font-size: 1.3rem; margin-bottom: 4px; }
@@ -291,7 +291,29 @@ a.work-card:hover h3 { color: var(--navy-2); }
 .hero h1 { font-size: clamp(2.1rem, 3.5vw, 2.95rem); line-height: 1.12; }
 .path-note { display: flex; gap: 10px; align-items: flex-start; margin: -6px 0 20px; padding-top: 14px; border-top: 1px solid rgba(255, 255, 255, .16); font-size: .88rem; font-weight: 600; color: #fff; }
 .path-note::before { content: ""; flex: none; width: 18px; height: 18px; margin-top: 1px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z' fill='none' stroke='%23ffffff' stroke-width='1.8' stroke-linejoin='round'/%3E%3Cpath d='M9 12l2 2 4-4' fill='none' stroke='%23ffffff' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat; }
-@media (min-width: 901px) { .path.featured { transform: translateY(-10px); } }
+@media (min-width: 1101px) { .path.featured { transform: translateY(-10px); } }
+
+/* ---------- Fourth path (security assessment) and assessment section ---------- */
+.paths { grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.paths .path { padding: 30px 22px; }
+.paths .path h3 { font-size: 1.2rem; hyphens: auto; }
+@media (max-width: 1100px) { .paths { grid-template-columns: repeat(2, 1fr); gap: 32px 24px; } .paths .path { padding: 32px 28px; } }
+@media (max-width: 700px) { .paths { grid-template-columns: 1fr; } }
+
+.assessment { background: var(--bg-soft); border-top: 1px solid var(--line); }
+.steps-5 { grid-template-columns: repeat(5, 1fr); gap: 32px; }
+.steps-light h3 { color: var(--ink); }
+.steps-light p { color: var(--text); }
+.steps-light .num { background: var(--navy); color: #fff; }
+.steps-light li:not(:last-child)::after { color: var(--navy); right: -24px; }
+.assessment-foot { margin-top: 40px; display: grid; gap: 14px; max-width: 780px; }
+.assessment-foot p { margin: 0; }
+.assessment-note { display: flex; gap: 12px; align-items: flex-start; background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--navy); border-radius: var(--radius); padding: 16px 18px; font-weight: 600; color: var(--ink); font-size: .93rem; }
+.assessment-note::before { content: ""; flex: none; width: 20px; height: 20px; margin-top: 1px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z' fill='none' stroke='%230b2147' stroke-width='1.8' stroke-linejoin='round'/%3E%3Cpath d='M9 12l2 2 4-4' fill='none' stroke='%230b2147' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat; }
+.assessment-limits { color: var(--muted); font-size: .9rem; }
+@media (max-width: 1100px) { .steps-5 { grid-template-columns: repeat(3, 1fr); } .steps-5 li::after { display: none; } }
+@media (max-width: 900px) { .steps-5 { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .steps-5 { grid-template-columns: 1fr; } }
 
 /* ---------- Analytics consent banner ---------- */
 .consent { position: fixed; left: 24px; right: 24px; bottom: 24px; z-index: 100; max-width: 760px; margin-inline: auto; display: flex; align-items: center; gap: 16px 24px; padding: 18px 22px; background: var(--white); border: 1px solid var(--line); border-left: 4px solid var(--red); border-radius: var(--radius); box-shadow: 0 12px 40px rgba(11, 33, 71, .18); }
